@@ -1,5 +1,5 @@
 {
-  "name": "daybook",
+  "name": "MemoSphere",
   "version": "1.0.0",
   "description": "A MERN stack application to manage daily journals and tasks",
   "main": "src/index.js",
@@ -9,7 +9,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/thenileshnishad/daybook.git"
+    "url": ""
   },
   "keywords": [
     "mern",
@@ -21,9 +21,9 @@
   "author": "Pritam Singh",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/thenileshnishad/daybook/issues"
+    "url": ""
   },
-  "homepage": "https://github.com/thenileshnishad/daybook#readme",
+  "homepage": "",
   "dependencies": {
     "bcryptjs": "^3.0.2",
     "cookie-parser": "^1.4.7",
